@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796052837304,
+      "tag": "0000_legal_spectrum",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796179209078,
+      "tag": "0001_next_nomad",
+      "breakpoints": true
+    }
+  ]
+}
